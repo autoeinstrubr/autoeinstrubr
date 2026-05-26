@@ -1,16 +1,17 @@
-## Hi there 👋
+# ⚙️ Bem-vindo ao repositório do Automação & Instrumentação BR!
 
-<!--
-**autoeinstrubr/autoeinstrubr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Somos um projeto dedicado a explorar, documentar e compartilhar conhecimento técnico sobre o universo da automação industrial e do controle de processos. Nosso objetivo é transformar conceitos complexos em materiais práticos e acessíveis.
 
-Here are some ideas to get you started:
+### 🛠️ O que abordamos por aqui
+* **Instrumentação Industrial:** Princípios de funcionamento de sensores, transmissores (Pt100, termopares) e malhas de controle PID.
+* **Controle e Automação:** Lógica de programação para CLPs e parametrização de inversores de frequência.
+* **Engenharia e Projetos:** Leitura, interpretação e desenvolvimento de diagramas P&ID utilizando a norma ISA 5.1.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌐 Onde nos encontrar
+* **Portal Oficial:** [autoeinstrubr.com.br](https://autoeinstrubr.com.br) 
+
+
+---
+💡 *Fique à vontade para explorar nossos repositórios, utilizar nossos códigos de exemplo e contribuir com a comunidade técnica!*
+
+
