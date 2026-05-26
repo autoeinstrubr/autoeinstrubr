@@ -12,6 +12,6 @@ Somos um projeto dedicado a explorar, documentar e compartilhar conhecimento té
 
 
 ---
-💡 *Fique à vontade para explorar nossos repositórios, utilizar nossos códigos de exemplo e contribuir com a comunidade técnica!*
+💡 *Automação & Instrumentação BR, decodificando a tecnologia que move a indústria.*
 
 
